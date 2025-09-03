@@ -1,0 +1,51 @@
+baseURL = 'https://tgt.fyi/'
+languageCode = 'en-us'
+title = 'The Graffiti Team'
+theme = 'terminal'
+
+[params]
+  # Main info
+  mainSections = ["posts"]
+  description = "Quirky hardware graffiti robotics crew"
+  
+  # Terminal theme specific settings
+  colorScheme = "dark" # Options: light, dark, auto
+  fontSize = "16px"
+  
+  # Social links
+  [params.social]
+    github = "your-github"
+    twitter = "your-twitter"
+    instagram = "your-instagram"
+    linkedin = "your-linkedin"
+    youtube = "your-youtube"
+    
+  # Menu items
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 10
+    
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 20
+    
+  [[menu.main]]
+    identifier = "blog"
+    name = "Blog"
+    url = "/posts/"
+    weight = 30
+    
+  [[menu.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 40
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
